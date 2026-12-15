@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Cinema"
+  short_description: "Direct, render and review cinematic CG and music videos"
+  default_prompt: "用 $blender-cinema 根据我的参考图或音乐制作一段 Blender 电影级试片，检查画面、节奏和声音后交付可编辑工程。"
